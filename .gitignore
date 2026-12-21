@@ -1,0 +1,59 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js & build outputs
+/.next/
+/out/
+/build/
+/dist/
+/coverage/
+
+# Environment files (keep .env.example tracked)
+.env
+.env.*
+.env.local
+!.env.example
+
+# Logs, caches & temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.cache/
+.turbo/
+tmp/
+temp/
+
+# SQLite databases, backups, uploaded videos & private generated assets
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.db.bak
+*.sqlite
+*.sqlite3
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+/uploads/
+/storage/
+/data/
+/local-videos/
+
+# Private keys, certificates & credential files
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*service-account*.json
+*credentials*.json
+client_secret*.json
+
+# OS files
+.DS_Store
+Thumbs.db
